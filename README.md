@@ -2,6 +2,8 @@
 
 [**📖 Paper**](https://arxiv.org/abs/2602.12135) | [**🏠 Website**](https://naruto-2024.github.io/wavbench.github.io/) | [**🤗 Dataset (HuggingFace)**](https://huggingface.co/datasets/WavBench/WavBench)
 
+This repository accompanies our paper "WavBench: Benchmarking Reasoning, Colloquialism, and Paralinguistics for End-to-End Spoken Dialogue Models", accepted to AAAI 2027.
+
 ## Overview of WavBench
 
 <div align="center">
@@ -95,7 +97,7 @@ conda activate wavbench
 pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 pip install -r requirements.txt
 
-git clone https://github.com/NARUTO-2024/WavBench.git
+git clone https://github.com/MM-Speech/WavBench.git
 cd WavBench
 ```
 
